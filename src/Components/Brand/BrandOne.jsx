@@ -37,12 +37,12 @@ function BrandOne({className}) {
                 <Link to="#">
                   <img
                     className="original"
-                    src={`/assets/img/brand/${brand}`}
+                    src={`./assets/img/brand/${brand}`}
                     alt="Brand Logo"
                   />
                   <img
                     className="gray"
-                    src={`/assets/img/brand/${brand}`}
+                    src={`./assets/img/brand/${brand}`}
                     alt="Brand Logo"
                   />
                 </Link>
