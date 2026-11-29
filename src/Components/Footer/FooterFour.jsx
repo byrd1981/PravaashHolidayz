@@ -243,7 +243,7 @@ function FooterFour() {
                     <div className="row justify-content-between align-items-center">
                         <div className="col-md-6">
                             <p className="copyright-text">
-                                Copyright 2026 <Link to="/">Tourm</Link>. All Rights
+                                Copyright 2026 <Link to="/">Pravaash Holidayz</Link>. All Rights
                                 Reserved.
                             </p>
                         </div>
