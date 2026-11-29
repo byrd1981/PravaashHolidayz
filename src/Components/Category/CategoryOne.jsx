@@ -9,10 +9,10 @@ const CategoryOne = () => {
   const swiperRef = useRef(null);
 
   const categories = [
-    { id: 1, title: "Cruises", imgSrc: "/assets/img/category/category_1_1.jpg" },
-    { id: 4, title: "Wildlife", imgSrc: "/assets/img/category/category_1_4.jpg" },
-    { id: 6, title: "Cruises", imgSrc: "/assets/img/category/category_1_1.jpg" },
-    { id: 9, title: "Wildlife", imgSrc: "/assets/img/category/category_1_4.jpg" },
+    { id: 1, title: "Adventure", imgSrc: "./assets/img/category/category_1_1.jpg" },
+    { id: 4, title: "Beach", imgSrc: "./assets/img/category/category_1_4.jpg" },
+    { id: 6, title: "Heritage", imgSrc: "./assets/img/category/category_1_1.jpg" },
+    { id: 9, title: "Pilgrimage", imgSrc: "./assets/img/category/category_1_4.jpg" },
   ];
 
   useEffect(() => {
