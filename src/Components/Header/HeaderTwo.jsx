@@ -59,7 +59,7 @@ function HeaderTwo() {
                                             <li className="d-none d-md-inline-block">
                                                 <Link to="/contact">Support</Link>
                                             </li>
-                                            <li>
+                                            {/* <li>
                                                 <button
                                                     type="button"
                                                     onClick={() => setIsLoginFormOpen(true)}
@@ -67,7 +67,7 @@ function HeaderTwo() {
                                                     Sign In / Register
                                                     <i className="fa-regular fa-user" />
                                                 </button>
-                                            </li>
+                                            </li> */}
                                         </ul>
                                     </div>
                                 </div>
