@@ -12,12 +12,13 @@ function Booking() {
     const [formMessage, setFormMessage] = useState({ text: "", type: "" });
 
     const destinationOptions = [
-        { value: "Australia", label: "Australia" },
-        { value: "Dubai", label: "Dubai" },
-        { value: "England", label: "England" },
-        { value: "Sweden", label: "Sweden" },
-        { value: "Thailand", label: "Thailand" },
-        { value: "Switzerland", label: "Switzerland" },
+        { value: "Gujarat", label: "Gujarat" },
+        { value: "Rajasthan", label: "Rajasthan" },
+        { value: "Karnataka", label: "Karnataka" },
+        { value: "Kerala", label: "Kerala" },
+        { value: "Andaman", label: "Andaman" },
+        { value: "Vietnam", label: "Vietnam" },
+        { value: "Kashmir", label: "Kashmir" },
     ];
     const adventureOptions = [
         { value: "Beach", label: "Beach" },
