@@ -104,7 +104,7 @@ function HeaderOne() {
                                             <li>
                                                 <Link to="/tour">Packages</Link>
                                             </li>
-                                            <li className="menu-item-has-children">
+                                            {/* <li className="menu-item-has-children">
                                                 <Link to="#">Gallery</Link>
                                                 <ul className="sub-menu">
                                                     <li>
@@ -114,7 +114,7 @@ function HeaderOne() {
                                                         <Link to="/service/1">Service Details</Link>
                                                     </li>
                                                 </ul>
-                                            </li>
+                                            </li> */}
                                             {/* <li className="menu-item-has-children">
                                                 <Link to="#">Activities</Link>
                                                 <ul className="sub-menu">
