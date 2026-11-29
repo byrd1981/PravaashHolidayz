@@ -20,9 +20,9 @@ function BannerFour() {
                         <Link to="/tour" className="th-btn th-icon">
                             Explore Tours
                         </Link>
-                        <Link to="/service" className="th-btn style3 th-icon">
+                        {/* <Link to="/service" className="th-btn style3 th-icon">
                             Our Services
-                        </Link>
+                        </Link> */}
                     </div>
                 </div>
                 <div className="shape-mockup shape1"

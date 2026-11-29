@@ -95,9 +95,9 @@ function BannerOne() {
                                         <Link to="/tour" className="th-btn th-icon">
                                             Explore Tours
                                         </Link>
-                                        <Link to="/service" className="th-btn style2 th-icon">
+                                        {/* <Link to="/service" className="th-btn style2 th-icon">
                                             Our Services
-                                        </Link>
+                                        </Link> */}
                                     </div>
                                 </div>
                             </div>
@@ -137,9 +137,9 @@ function BannerOne() {
                                         <Link to="/tour" className="th-btn th-icon">
                                             Explore Tours
                                         </Link>
-                                        <Link to="/service" className="th-btn style2 th-icon">
+                                        {/* <Link to="/service" className="th-btn style2 th-icon">
                                             Our Services
-                                        </Link>
+                                        </Link> */}
                                     </div>
                                 </div>
                             </div>
@@ -179,9 +179,9 @@ function BannerOne() {
                                         <Link to="/tour" className="th-btn th-icon">
                                             Explore Tours
                                         </Link>
-                                        <Link to="/service" className="th-btn style2 th-icon">
+                                        {/* <Link to="/service" className="th-btn style2 th-icon">
                                             Our Services
-                                        </Link>
+                                        </Link> */}
                                     </div>
                                 </div>
                             </div>
