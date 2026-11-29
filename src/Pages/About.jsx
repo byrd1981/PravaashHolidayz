@@ -16,7 +16,7 @@ function About() {
         <>
             <HeaderOne />
             <Breadcrumb
-                title="About"
+                title="About PRAVAASH"
             />
             <AboutFour />
             <OfferTwo />            
@@ -32,3 +32,4 @@ function About() {
 }
 
 export default About
+
