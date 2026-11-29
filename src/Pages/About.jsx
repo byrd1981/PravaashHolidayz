@@ -16,7 +16,7 @@ function About() {
         <>
             <HeaderOne />
             <Breadcrumb
-                title="About PRAVAASH"
+                title="About"
             />
             <AboutFour />
             <OfferTwo />            
