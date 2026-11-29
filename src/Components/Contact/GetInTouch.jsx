@@ -49,7 +49,7 @@ function GetInTouch() {
                             <div className="about-contact-details">
                                 <h6 className="box-title">Email Address</h6>
                                 <p className="about-contact-details-text">
-                                    <Link to="mailto:info@pravaashholidayz.com">info@pravaashholidayz.com</Link>
+                                    <Link to="mailto:pravaashholidayz@gmail.com">pravaashholidayz@gmail.com</Link>
                                 </p>
                                 <p className="about-contact-details-text">
                                     <Link to="https://www.pravaashholidayz.com">www.pravaashholidayz.com</Link>
