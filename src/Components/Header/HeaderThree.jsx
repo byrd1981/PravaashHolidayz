@@ -214,9 +214,9 @@ function HeaderThree() {
                                                             </li>
                                                         </ul>
                                                     </li>
-                                                    <li>
+                                                    {/* <li>
                                                         <Link to="/gallery">Gallery</Link>
-                                                    </li>
+                                                    </li> */}
                                                     <li>
                                                         <Link to="/tour">Our Tour</Link>
                                                     </li>

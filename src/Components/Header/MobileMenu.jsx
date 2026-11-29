@@ -117,7 +117,7 @@ function MobileMenu({ isOpen, onClose }) {
                                 <li><Link to="/cart">Cart Page</Link></li>
                                 <li><Link to="/checkout">Checkout</Link></li>
                                 <li><Link to="/wishlist">Wishlist</Link></li>
-                                <li><Link to="/gallery">Gallery</Link></li>
+                                {/* <li><Link to="/gallery">Gallery</Link></li> */}
                                 <li><Link to="/tour">Our Tour</Link></li>
                                 <li><Link to="/tour-details">Tour Details</Link></li>
                                 <li><Link to="/resort">Resort Page</Link></li>
