@@ -89,12 +89,12 @@ function FooterThree() {
                                         <li>
                                             <Link to="/about">About us</Link>
                                         </li>
-                                        <li>
+                                        {/* <li>
                                             <Link to="/service">Our Service</Link>
                                         </li>
                                         <li>
                                             <Link to="/contact">Terms of Service</Link>
-                                        </li>
+                                        </li> */}
                                         <li>
                                             <Link to="/contact">Tour Booking Now</Link>
                                         </li>
