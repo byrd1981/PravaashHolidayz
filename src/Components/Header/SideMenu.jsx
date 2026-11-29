@@ -13,7 +13,7 @@ function SideMenu({ isOpen, onClose }) {
                         <div className="th-widget-about">
                             <div className="about-logo">
                                 <Link to="/">
-                                    <img src="assets/img/logo2.svg" alt="Tourm" />
+                                    <img src="assets/img/logo2.svg" alt="Pravaash Holidayz" />
                                 </Link>
                             </div>
                             <p className="about-text">

@@ -85,7 +85,7 @@ function HeaderOne() {
                                 <div className="col-auto">
                                     <div className="header-logo">
                                         <Link to="/">
-                                            <img src="/assets/img/logo.png" alt="Tourm" />
+                                            <img src="/assets/img/logo.png" alt="Pravaash Holidayz" />
                                         </Link>
                                     </div>
                                 </div>

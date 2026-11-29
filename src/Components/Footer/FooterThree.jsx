@@ -51,7 +51,7 @@ function FooterThree() {
                                 <div className="th-widget-about">
                                     <div className="about-logo">
                                         <Link to="/">
-                                            <img src="/assets/img/logo5.svg" alt="Tourm" />
+                                            <img src="/assets/img/logo5.svg" alt="Pravaash Holidayz" />
                                         </Link>
                                     </div>
                                     <p className="about-text">

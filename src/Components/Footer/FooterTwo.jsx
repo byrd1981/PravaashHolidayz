@@ -36,7 +36,7 @@ function FooterTwo() {
                                 <div className="th-widget-about">
                                     <div className="about-logo">
                                         <Link to="/">
-                                            <img src="/assets/img/logo-white.svg" alt="Tourm" />
+                                            <img src="/assets/img/logo-white.svg" alt="Pravaash Holidayz" />
                                         </Link>
                                     </div>
                                     <p className="about-text">

@@ -39,7 +39,7 @@ function MobileMenu({ isOpen, onClose }) {
 
                 <div className="mobile-logo">
                     <Link to="/">
-                        <img src="/assets/img/logo2.svg" alt="Tourm" />
+                        <img src="/assets/img/logo2.svg" alt="Pravaash Holidayz" />
                     </Link>
                 </div>
 

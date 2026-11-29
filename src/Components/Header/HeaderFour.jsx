@@ -83,7 +83,7 @@ function HeaderFour() {
                         <div className="col-auto">
                            <div className="header-logo">
                               <Link to="/">
-                                 <img src="/assets/img/logo4.svg" alt="Tourm" />
+                                 <img src="/assets/img/logo4.svg" alt="Pravaash Holidayz" />
                               </Link>
                            </div>
                         </div>
