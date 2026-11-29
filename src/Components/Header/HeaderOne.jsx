@@ -53,10 +53,6 @@ function HeaderOne() {
                             </div>
                             <div className="col-auto">
                                 <div className="header-right">
-                                    <div className="currency-menu">
-                                        <NiceSelect options={languageOptions} defaultValue="Language" />
-                                    </div>
-
                                     <div className="header-links">
                                         <ul>
                                             <li className="d-none d-md-inline-block">
