@@ -29,7 +29,7 @@ function HomeThree() {
             <ElementSection className="bg-white"/>
             <ContactOne />
             <TestimonialThree />
-            <BrandOne className="space"/>
+            {/* <BrandOne className="space"/> */}
             <BlogThree />
             <FooterTwo />
             <ScrollToTop />
