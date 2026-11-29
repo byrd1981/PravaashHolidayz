@@ -10,9 +10,9 @@ const CategoryOne = () => {
 
   const categories = [
     { id: 1, title: "Adventure", imgSrc: "./assets/img/category/category_1_1.jpg" },
-    { id: 4, title: "Beach", imgSrc: "./assets/img/category/category_1_4.jpg" },
-    { id: 6, title: "Heritage", imgSrc: "./assets/img/category/category_1_1.jpg" },
-    { id: 9, title: "Pilgrimage", imgSrc: "./assets/img/category/category_1_4.jpg" },
+    { id: 2, title: "Beach", imgSrc: "./assets/img/category/category_1_2.jpg" },
+    { id: 3, title: "Heritage", imgSrc: "./assets/img/category/category_1_3.jpg" },
+    { id: 4, title: "Pilgrimage", imgSrc: "./assets/img/category/category_1_4.jpg" },
   ];
 
   useEffect(() => {
