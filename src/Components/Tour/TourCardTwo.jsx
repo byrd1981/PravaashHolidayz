@@ -6,7 +6,7 @@ function TourCardTwo(props) {
     return (
         <div className="tour-box style-flex th-ani">
             <div className="tour-box_img global-img">
-                <img src={`/assets/img/tour/${tourImage}`} alt="" />
+                <img src={`./assets/img/tour/${tourImage}`} alt="" />
             </div>
             <div className="tour-content">
                 <h3 className="box-title">
