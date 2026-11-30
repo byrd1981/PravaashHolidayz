@@ -18,9 +18,9 @@ function GetInTouch() {
                             <div className="about-contact-details">
                                 <h6 className="box-title">Our Address</h6>
                                 <p className="about-contact-details-text">
-                                    F/410, SOBO Centre, Nr. Safal Parisar, Gala Gymkhana Road, South Bopal, Bopal
+                                    Bopal, Ahmedabad – 380 058
                                 </p>
-                                <p className="about-contact-details-text">Ahmedabad – 380 058, Gujarat, India</p>
+                                <p className="about-contact-details-text">Gujarat, India</p>
                             </div>
                         </div>
                     </div>

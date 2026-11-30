@@ -4,11 +4,13 @@ import NiceSelect from '../Header/NiceSelect';
 
 function ContactOne() {
     const tourOptions = [
-        { value: "Africa Adventure", label: "Africa Adventure" },
-        { value: "Africa Wild", label: "Africa Wild" },
-        { value: "Asia", label: "Asia" },
-        { value: "Scandinavia", label: "Scandinavia" },
-        { value: "Western Europe", label: "Western Europe" },
+        { value: "Gujarat", label: "Gujarat" },
+        { value: "Rajasthan", label: "Rajasthan" },
+        { value: "Karnataka", label: "Karnataka" },
+        { value: "Kerala", label: "Kerala" },
+        { value: "Andaman", label: "Andaman" },
+        { value: "Vietnam", label: "Vietnam" },
+        { value: "Kashmir", label: "Kashmir" },
       ];
     return (
         <div

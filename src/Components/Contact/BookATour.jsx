@@ -5,10 +5,14 @@ Modal.setAppElement('#root');
 function BookATour() {
     const [modalIsOpen, setModalIsOpen] = useState(false);
     const countryOptions = [
-        { value: "country", label: "Select Tour Type" },
-        { value: "Africa Adventure", label: "Africa Adventure" },
-        { value: "Africa Wild", label: "Africa Wild" },
-        { value: "Asia", label: "Asia" },
+        { value: "tourtype", label: "Select Tour Type" },
+        { value: "Gujarat", label: "Gujarat" },
+        { value: "Rajasthan", label: "Rajasthan" },
+        { value: "Karnataka", label: "Karnataka" },
+        { value: "Kerala", label: "Kerala" },
+        { value: "Andaman", label: "Andaman" },
+        { value: "Vietnam", label: "Vietnam" },
+        { value: "Kashmir", label: "Kashmir" },
     ];
     return (
         <div
